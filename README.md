@@ -1,90 +1,102 @@
+<div align="center">
+<img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
+<h1>Francisco Vale</h1>
+<p><b>Frontend Engineer | Angular &amp; TypeScript | Frontend Architecture | AI Augmented Development</b></p>
+<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=JavaScript%20%C2%B7%20TypeScript%20%C2%B7%20CSS%20%C2%B7%20HTML" alt="" /></a></p>
+<p><img src="https://img.shields.io/badge/Location-Porto%2C_PT-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=googlemaps&amp;logoColor=white" alt="Location: Porto, PT" /></p>
+<p><a href="https://chicojunior.dev"><img src="https://img.shields.io/badge/Portfolio-Live-7c3aed?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio: Live" /></a>
+<a href="https://github.com/chicojunior"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a>
+<a href="https://x.com/chicovjr"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=x&amp;logoColor=white" alt="X: Follow" /></a></p>
+<p><img src="https://komarev.com/ghpvc/?username=chicojunior&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/chicojunior?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/chicojunior?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
+</div>
 
-# Hey, I'm Francisco, but Chico works too 👋
+## About
 
-### Frontend Engineer · Angular · TypeScript · Frontend Architecture
+<table>
+<tbody>
+<tr><td align="left"><b>Based in</b></td><td align="left">Porto, PT</td></tr>
+<tr><td align="left"><b>Core stack</b></td><td align="left">JavaScript · TypeScript · CSS · HTML · Ruby · Java</td></tr>
+<tr><td align="left"><b>On GitHub</b></td><td align="left">75 repositories · 32 stars · 75 contributions this year</td></tr>
+</tbody>
+</table>
 
-> I build frontends that survive redesigns, framework upgrades,
-> legacy code, and those suspiciously simple "quick change" requests.
+## Featured projects
 
-Originally from 🇧🇷 **Fortaleza, Brazil**, now based in 🇵🇹 **Porto, Portugal**.
+### <a href="https://github.com/chicojunior/chicojunior.github.io">chicojunior.github.io</a>
 
-I've been building web applications professionally since **2015**, mostly working on enterprise products with international teams.
+My website
 
-My specialty is **Angular + TypeScript**, particularly modernizing existing applications, improving frontend architecture, and building interfaces that are easier to evolve and maintain.
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">HTML</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">2</td></tr>
+<tr><td align="left"><b>Live</b></td><td align="left"><a href="https://chicojunior.dev/">chicojunior.dev</a></td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/chicojunior/chicojunior.github.io">chicojunior.github.io</a></td></tr>
+</tbody>
+</table>
 
-I like code that's easy to understand, systems that age well, and releases that are boring — in the best possible way.
+### <a href="https://github.com/chicojunior/cc-stock-dashboard">cc-stock-dashboard</a>
 
----
+Angular stock dashboard with a serverless proxy that keeps the market-data API key off the client. Angular Material, RxJS, unit tests
 
-## 🧑‍💻 What I work on
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">JavaScript</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">1</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/chicojunior/cc-stock-dashboard">cc-stock-dashboard</a></td></tr>
+</tbody>
+</table>
 
-- **Frontend engineering:** Building and evolving Angular applications for real-world business workflows.
-- **Modernization:** Upgrading frameworks and refactoring legacy code without putting feature delivery on hold.
-- **UI architecture:** Creating reusable components and shared libraries across applications.
-- **Quality:** Testing, maintainability, responsive UX, and reducing technical debt.
-- **Collaboration:** Working with product, design, backend, and QA teams to turn requirements into reliable software.
+### <a href="https://github.com/chicojunior/agentic-inbox">agentic-inbox</a>
 
-I care about the difference between **"it works"** and **"we can still understand this code two years from now."**
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">TypeScript</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/chicojunior/agentic-inbox">agentic-inbox</a></td></tr>
+</tbody>
+</table>
 
----
+### <a href="https://github.com/chicojunior/biotracker">biotracker</a>
 
-## 🧰 My toolbox
+Personal health tracker: React 19, Vite, Tailwind and Vitest, with a TypeScript API and Drizzle/Postgres. Manual-first, own-your-data
 
-### Daily drivers
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">TypeScript</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/chicojunior/biotracker">biotracker</a></td></tr>
+</tbody>
+</table>
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
+## Skills
 
-### Testing & engineering
+### Languages
 
-![Playwright](https://img.shields.io/badge/Playwright-111111?style=flat-square&logo=playwright&logoColor=white)
-![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=flat-square&logo=jasmine&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<p><img src="https://skillicons.dev/icons?i=javascript,typescript,ruby,java&theme=dark&perline=12" alt="JavaScript, TypeScript, Ruby, Java" /></p>
 
-### Currently exploring
+### Frontend
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+<p><img src="https://skillicons.dev/icons?i=css,html,sass,svelte&theme=dark&perline=12" alt="CSS, HTML, SCSS, Svelte" /></p>
 
-Mostly Angular. Increasingly curious about React and backend development.
+## GitHub activity
 
-And yes, CSS still surprises me occasionally.
+<table>
+<thead><tr><th align="right">Contributions (last year)</th><th align="right">Current streak</th><th align="right">Longest streak</th><th align="right">Stars</th><th align="right">Repositories</th></tr></thead>
+<tbody>
+<tr><td align="right">75</td><td align="right">3 days</td><td align="right">3 days</td><td align="right">32</td><td align="right">75</td></tr>
+</tbody>
+</table>
 
----
+<sub>Top languages</sub><br />
+<b>JavaScript</b> 72% &nbsp;·&nbsp; <b>TypeScript</b> 11% &nbsp;·&nbsp; <b>CSS</b> 10% &nbsp;·&nbsp; <b>HTML</b> 5% &nbsp;·&nbsp; <b>Ruby</b> 1%
 
-## 🔭 What keeps me curious
+## Contact
 
-Beyond my daily work, I'm interested in:
+<a href="https://github.com/chicojunior">GitHub</a> &nbsp;·&nbsp; <a href="https://chicojunior.dev">Website</a> &nbsp;·&nbsp; <a href="https://x.com/chicovjr">X</a>
 
-- Scalable frontend architecture and design systems
-- Web performance and accessibility
-- Testing strategies and developer experience
-- AI-assisted software engineering
-- Learning how other ecosystems solve familiar problems
+<img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
 
-I enjoy figuring out not just **how to build something**, but how to make the next developer's life a little easier.
-
-Most of my professional work lives in private repositories. My public GitHub is a mix of experiments, learning projects, and things I build out of curiosity.
-
----
-
-## 🎸 When I'm not coding
-
-You'll probably find me playing guitar or bass, rearranging a pedalboard that was already working perfectly, playing video games, enjoying tabletop RPGs, or watching motorsports.
-
-Apparently, I enjoy hobbies that also involve endless tweaking and questionable upgrade decisions.
-
----
-
-## 🌐 Elsewhere on the internet
-
-- 🌍 **Portfolio:** [chicojunior.github.io](https://chicojunior.github.io/)
-- 💼 **LinkedIn:** [franciscovale](https://www.linkedin.com/in/franciscovale/)
-- ✉️ **Email:** [fdovalejr@gmail.com](mailto:fdovalejr@gmail.com)
-- 🐦 **X / Twitter:** [@chicovjr](https://x.com/chicovjr)
+<sub>Résumé README · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=chicojunior">GitSkins</a></sub>
